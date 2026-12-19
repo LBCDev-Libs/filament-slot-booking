@@ -8,14 +8,14 @@ Dentro de la suite de LBCDev, `lbcdev/schedule-core` interpreta los horarios y g
 
 ## Instalación
 
-Cuando haya una versión publicada, ejecuta en la aplicación que ya tiene Filament instalado
+Ejecuta en la aplicación que ya tiene Filament instalado
 
 ```bash
 composer require lbcdev/filament-slot-booking
 php artisan migrate
 ```
 
-Si las dependencias aún no están en Packagist, registra los repositorios VCS de [schedule-core](https://github.com/LBCDev-Libs/schedule-core) y [laravel-slot-booking](https://github.com/LBCDev-Libs/laravel-slot-booking) en el Composer de la aplicación. Composer solo consulta los repositorios del proyecto raíz. Ambos paquetes deben ofrecer una versión compatible con `^0.1`.
+Las dependencias (`lbcdev/schedule-core` y `lbcdev/laravel-slot-booking`) se instalan solas desde [Packagist](https://packagist.org/packages/lbcdev/).
 
 Laravel descubre el proveedor, las traducciones y la migración de reservas. Para personalizar los textos de la interfaz y los errores del servicio, ejecuta
 
